@@ -1,0 +1,5 @@
+{
+  "name": "ScreamStream - Horror Discovery",
+  "description": "A terrifyingly good horror movie discovery engine powered by Gemini. Find movies, get AI suggestions, and check real-time IMDb data via Google Search.",
+  "requestFramePermissions": []
+}
